@@ -1,0 +1,20 @@
+﻿# Local data and generated outputs
+*.xlsx
+*.csv
+*.pkl
+*.joblib
+*.parquet
+*.feather
+*.h5
+*.pt
+*.pth
+*.png
+*.jpg
+*.jpeg
+*.pdf
+outputs/
+data/
+results/
+__pycache__/
+.ipynb_checkpoints/
+.env

@@ -1,0 +1,16 @@
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+lifelines
+tableone
+matplotlib
+seaborn
+plotly
+umap-learn
+xgboost
+shap
+torch
+openpyxl
+jupyter
