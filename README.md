@@ -5,6 +5,7 @@ Manuscript: Decoding Sepsis Heterogeneity: Deep Learning Phenotyping and Targete
 ## Files
 
 - `sepsis_phenotyping_and_mortality_prediction.ipynb`: analysis notebook used for unsupervised sepsis phenotyping, phenotype validation, survival analysis, mortality prediction, SHAP interpretation, and figure/table generation.
+- `make_final_figures.py`: utility script that assembles generated figure panels into final transparent-background manuscript figures.
 - `requirements.txt`: Python package requirements.
 
 ## Data Access
@@ -17,6 +18,7 @@ To reproduce the analysis, users should:
 2. Generate the cleaned analysis table described in the manuscript, or place the cleaned table used by the notebook in the working data directory.
 3. Update the `out_dir` variable in the notebook to the local data/output directory.
 4. Run the notebook cells sequentially.
+5. Run `python make_final_figures.py` after the figure panels are available to assemble the final transparent manuscript figures.
 
 ## Expected Main Input
 
@@ -37,6 +39,7 @@ The notebook generates the main and supplementary tables, cluster labels, model 
 - `Table_2_Cluster_Prediction.xlsx`
 - `Table_3_Model_Comparison.xlsx`
 - Figure panels for clustering, survival analysis, model performance, calibration, decision curve analysis, and SHAP interpretation.
+- Final assembled transparent figures named `Figure_1_final_transparent.png` through `Figure_7_final_transparent.png`.
 
 ## Review Access
 
